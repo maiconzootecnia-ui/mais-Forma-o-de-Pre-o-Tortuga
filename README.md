@@ -11,13 +11,13 @@ Calculadora de preços e orçamentos para clientes. O app abre diretamente na ca
 
 ## Tabelas e campanhas
 
-Os produtos, preços por kg de MT1, MT2, MT3, GO e PA02, pesos das embalagens e campanhas ficam em `src/PriceCalculator.jsx`. Identifique produtos pelo código ao atualizar as tabelas. A opção PA02 usa somente a coluna PA 2 do PDF Nutrição Pará, datado de 16/10/2026. A busca lista os produtos com preço na tabela escolhida; itens sem preço precisam de substituição, remoção ou preço manual para exportar o orçamento.
+Os produtos, preços por kg de MT1, MT2, MT3 e GO, pesos das embalagens e campanhas ficam em `src/PriceCalculator.jsx`. Identifique produtos pelo código ao atualizar as tabelas. O catálogo usa Nutrição de 17/11/2026 e ECO de 16/10/2026. Para cotações fora dessas tabelas, use a opção de preço manual.
 
 As linhas e divisões das tabelas ficam em `src/linhas-produtos.json`, associadas aos códigos dos produtos. Ao incluir um produto no catálogo, inclua seu código em exatamente um desses grupos. A busca mostra os produtos agrupados por esses títulos, sem seletores de linha ou divisão.
 
 O app abre com produto, quantidade e peso em branco e total zerado. Escolher um produto preenche apenas o peso da embalagem. Novos itens também começam vazios; as imagens só podem ser geradas após preencher produto (ou preço manual), quantidade e peso em todos os itens. Os cálculos e o modelo das imagens enviadas aos clientes são preservados.
 
-A campanha ESP de 4,5% foi prorrogada até 15/11/2026, inclusive, para os códigos participantes, também em PA02. O usuário aplica o desconto no card do produto. O app verifica a validade no horário de Cuiabá.
+A campanha Volta às Águas oferece 3% de desconto ESP nos códigos participantes até 30/11/2026, inclusive. O usuário aplica o desconto no card do produto. O app verifica a validade no horário de Cuiabá.
 
 ## Desenvolvimento
 
