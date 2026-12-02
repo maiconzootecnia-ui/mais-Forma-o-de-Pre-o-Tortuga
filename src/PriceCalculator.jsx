@@ -128,9 +128,9 @@ const PRODUTOS = [
 const CATEGORIAS = [...new Set(PRODUTOS.map((p) => p.cat))];
 
 // Campanha Volta às Águas: o usuário aplica o desconto ESP no card do produto.
-const CAMPANHA_VALIDA_ATE = "2026-11-30";
+const CAMPANHA_VALIDA_ATE = "2026-12-14";
 const CAMPANHA_DATA_BR = CAMPANHA_VALIDA_ATE.split("-").reverse().join("/");
-const CAMPANHA_PERCENTUAL = 3;
+const CAMPANHA_PERCENTUAL = 1.5;
 const PRODUTOS_EM_CAMPANHA = new Set([
   // Corte Pasto Linha Tradicional (TQ) - Mineral Pronto Uso
   "BRR103A030", "BRR100A030", "BRR056A030", "BRR101A030", "BRM077A025", "BRR059A025",
@@ -983,7 +983,7 @@ function ItemCard({ item, index, mtTier, encargo, faixaPedido, volumeTotalPedido
     {campanha && <div className="mp-campaign"><div><span>Volta às Águas</span><small>{fmt(CAMPANHA_PERCENTUAL, 1)}% de desconto · válida até {CAMPANHA_DATA_BR}</small></div>
       <button type="button" aria-pressed={campanhaSelecionada} onClick={() => {
         set({ campanhaPct: campanhaSelecionada ? 0 : CAMPANHA_PERCENTUAL, campanhaDaTabela: !campanhaSelecionada });
-      }}>{campanhaSelecionada ? "Remover" : "Aplicar"} {CAMPANHA_PERCENTUAL}%</button>
+      }}>{campanhaSelecionada ? "Remover" : "Aplicar"} {fmt(CAMPANHA_PERCENTUAL, 1)}%</button>
     </div>}
     <details className="mp-discounts"><summary>Descontos e ajustes <span>· {item.qtdePct == null && item.logisticaPct == null ? "automático" : "manual"}</span></summary>
       <div className="mp-discount-grid">

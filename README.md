@@ -17,7 +17,7 @@ As linhas e divisões das tabelas ficam em `src/linhas-produtos.json`, associada
 
 O app abre com produto, quantidade e peso em branco e total zerado. Escolher um produto preenche apenas o peso da embalagem. Novos itens também começam vazios; as imagens só podem ser geradas após preencher produto (ou preço manual), quantidade e peso em todos os itens. Os cálculos e o modelo das imagens enviadas aos clientes são preservados.
 
-A campanha Volta às Águas oferece 3% de desconto ESP nos códigos participantes até 30/11/2026, inclusive. O usuário aplica o desconto no card do produto. O app verifica a validade no horário de Cuiabá.
+A campanha Volta às Águas de dezembro oferece 1,5% de desconto ESP nos 24 códigos participantes até 14/12/2026, inclusive. O usuário aplica o desconto no card do produto. O app verifica a validade no horário de Cuiabá.
 
 ## Desenvolvimento
 
